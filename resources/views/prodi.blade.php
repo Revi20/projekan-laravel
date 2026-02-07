@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodi</title>
+</head>
+<body>
+    <nav>
+        <a href="{{ route('home') }}">HOME</a> - 
+        <a href="{{ route('mahasiswa') }}">MAHASISWA</a> - 
+        <a href="{{ route('prodi') }}">PRODI</a>
+    </nav>
+    <h1>Page > Prodi</h1>
+</body>
+</html>
